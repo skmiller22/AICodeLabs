@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Codelabs · Warburg Pincus AI</title>
+<title>AI Codelabs</title>
 <style>
   :root {
     --bg: #faf7f2;
@@ -602,7 +602,7 @@
 <body>
 
 <header class="site-header">
-  <h1>AI Codelabs @ Warburg Pincus</h1>
+  <h1>AI Codelabs</h1>
   <p class="tagline">Understanding the investing and operating implications of AI through hands-on exploration of LLMs &mdash; designed to get you over the &ldquo;I&rsquo;m not technical&rdquo; hump.</p>
 </header>
 
@@ -667,7 +667,7 @@
         <button class="copy-btn" data-copy-target="claude-md-content">Copy</button>
 <pre id="claude-md-content"><code># How to work with me on this codelab
 
-I'm a Warburg Pincus professional doing one of the AI Codelabs. I am Excel-fluent and a smart investor or operator, but I'm not a developer. I haven't written Python. I've barely lived in a terminal. I've used CLIs only by following someone else's instructions.
+I'm a finance professional doing one of the AI Codelabs. I am Excel-fluent and a smart investor or operator, but I'm not a developer. I haven't written Python. I've barely lived in a terminal. I've used CLIs only by following someone else's instructions.
 
 I'm doing this codelab to get hands-on with modern LLM tools and to build a real point of view on the investing and operating implications of AI. The goal isn't for me to leave as a developer — it's for me to leave with a feel for the *shape* of these tools and where they go to work in our business.
 
@@ -868,7 +868,7 @@ This is a learning exercise, not a production project. Pick the path that teache
 
       <div class="codelab-card">
         <h4><span class="num">11</span>Evals as a workflow</h4>
-        <p>Build a small eval suite for a real WP workflow &mdash; a Sources &amp; Uses table build is the default &mdash; scored against a rubric. Run the same suite across three models. Rank them. The point is that without an eval, every model-choice or prompt-tweak conversation is a vibe; with an eval, you have a number.</p>
+        <p>Build a small eval suite for a real workflow &mdash; a Sources &amp; Uses table build is the default &mdash; scored against a rubric. Run the same suite across three models. Rank them. The point is that without an eval, every model-choice or prompt-tweak conversation is a vibe; with an eval, you have a number.</p>
         <p class="firm-lens"><span class="firm-label">Firm lens</span> Most AI workflows worth rolling out at the firm &mdash; internal tools, portco diligence, automated analyses &mdash; should have an eval before they go past one user. The harness for evals is small; the discipline of writing the rubric is the hard part. Worth doing once before you scale any AI workflow to a team.</p>
       </div>
     </section>
@@ -3484,7 +3484,7 @@ This is a learning exercise, not a production project. Pick the path that teache
 
       <blockquote class="prompt">
         <span class="prompt-label">Paste into Claude</span>
-        <p>I&rsquo;m going to spend the next 60–90 minutes doing a deep-dive on something called <strong>Hermes Agent</strong>, which is an internal-or-evaluated agent platform at my firm (Warburg Pincus). Honestly, I&rsquo;m not 100% sure what Hermes is, who owns it, or how I get access. That&rsquo;s the first thing I need help with. Please start by helping me figure out: (1) what Hermes Agent is and what it&rsquo;s designed for, (2) who at the firm runs it or champions it, (3) how I sign in or request access. Use whatever tools you have — web search, internal docs you can reach, anything. I&rsquo;m not very technical, so explain as we go.</p>
+        <p>I&rsquo;m going to spend the next 60–90 minutes doing a deep-dive on something called <strong>Hermes Agent</strong>, which is an internal-or-evaluated agent platform at my firm. Honestly, I&rsquo;m not 100% sure what Hermes is, who owns it, or how I get access. That&rsquo;s the first thing I need help with. Please start by helping me figure out: (1) what Hermes Agent is and what it&rsquo;s designed for, (2) who at the firm runs it or champions it, (3) how I sign in or request access. Use whatever tools you have — web search, internal docs you can reach, anything. I&rsquo;m not very technical, so explain as we go.</p>
       </blockquote>
 
       <aside class="callout heads-up">
@@ -3513,7 +3513,7 @@ This is a learning exercise, not a production project. Pick the path that teache
       <h4>Suggested prompts</h4>
       <blockquote class="prompt">
         <span class="prompt-label">Paste into Claude</span>
-        <p>What is Hermes Agent at Warburg Pincus? Tell me what it does, what kinds of tasks it&rsquo;s designed for, what interaction channels it exposes (chat? Slack? Teams? email? something else?), and how it&rsquo;s different from Claude Code or Claude.ai. If you&rsquo;re not sure about something, say so rather than guessing.</p>
+        <p>What is Hermes Agent? Tell me what it does, what kinds of tasks it&rsquo;s designed for, what interaction channels it exposes (chat? Slack? Teams? email? something else?), and how it&rsquo;s different from Claude Code or Claude.ai. If you&rsquo;re not sure about something, say so rather than guessing.</p>
       </blockquote>
 
       <blockquote class="prompt">
@@ -4079,7 +4079,7 @@ This is a learning exercise, not a production project. Pick the path that teache
     <section id="what-youll-do">
       <h3>What you&rsquo;ll do</h3>
       <ul>
-        <li>Pick a bounded WP workflow with a definable right answer (default: a small Sources &amp; Uses table from a deal brief) and draft a scoring rubric with Claude.</li>
+        <li>Pick a bounded workflow with a definable right answer (default: a small Sources &amp; Uses table from a deal brief) and draft a scoring rubric with Claude.</li>
         <li>Build a small test set &mdash; 5&ndash;10 inputs paired with expert-graded reference outputs you trust.</li>
         <li>Have Claude write the eval harness: run the model under test, send its output to a judge model, score against the rubric, dump the results to a CSV.</li>
         <li>Run the same suite across three different models (e.g., Opus 4.7, Sonnet 4.5, Kimi 2.5) and rank them.</li>
@@ -4124,7 +4124,7 @@ This is a learning exercise, not a production project. Pick the path that teache
 
       <blockquote class="prompt">
         <span class="prompt-label">Paste into Claude</span>
-        <p>This is the capstone codelab in a series I&rsquo;ve been working through. I&rsquo;m going to build a small evaluation suite for a real Warburg Pincus workflow &mdash; specifically, generating a Sources &amp; Uses table from a one-page deal brief &mdash; and then run the same suite across three different models so I can rank them on a rubric instead of by vibes. I&rsquo;m not a developer. As we go, please explain what you&rsquo;re doing in plain English. Start by walking me through what an eval suite actually is, what the pieces are (inputs, reference outputs, rubric, judge), and what we&rsquo;ll need to build together.</p>
+        <p>This is the capstone codelab in a series I&rsquo;ve been working through. I&rsquo;m going to build a small evaluation suite for a real workflow at our firm &mdash; specifically, generating a Sources &amp; Uses table from a one-page deal brief &mdash; and then run the same suite across three different models so I can rank them on a rubric instead of by vibes. I&rsquo;m not a developer. As we go, please explain what you&rsquo;re doing in plain English. Start by walking me through what an eval suite actually is, what the pieces are (inputs, reference outputs, rubric, judge), and what we&rsquo;ll need to build together.</p>
       </blockquote>
 
       <aside class="callout heads-up">
@@ -4383,7 +4383,7 @@ This is a learning exercise, not a production project. Pick the path that teache
 </main>
 
 <footer class="site-footer">
-  <p>Codelabs · Warburg Pincus internal training. Designed to be done in 60–90 minutes with Claude Code.</p>
+  <p>AI Codelabs · Internal training. Designed to be done in 60–90 minutes with Claude Code.</p>
 </footer>
 
 <script>
@@ -4419,9 +4419,9 @@ This is a learning exercise, not a production project. Pick the path that teache
       codelabs.forEach(c => c.classList.toggle('active', c.id === targetId));
       const active = document.getElementById(targetId);
       if (active) rebuildToc(active);
-      // Update URL hash without scrolling
-      history.replaceState(null, '', '#' + targetId);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      // Update URL hash — wrapped for SharePoint iframe compatibility
+      try { history.replaceState(null, '', '#' + targetId); } catch(e) {}
+      try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch(e) {}
     }
 
     tabs.forEach(tab => {
@@ -4434,18 +4434,28 @@ This is a learning exercise, not a production project. Pick the path that teache
         const target = document.getElementById(btn.dataset.copyTarget);
         if (!target) return;
         const text = target.textContent;
-        navigator.clipboard.writeText(text).then(() => {
+        // clipboard.writeText may be blocked in SharePoint sandboxed iframes — fall back gracefully
+        const doFallback = () => {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta); ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            return true;
+          } catch(e) { return false; }
+        };
+        const succeed = () => {
           const original = btn.textContent;
-          btn.textContent = 'Copied ✓';
-          btn.classList.add('copied');
-          setTimeout(() => {
-            btn.textContent = original;
-            btn.classList.remove('copied');
-          }, 1500);
-        }).catch(() => {
-          btn.textContent = 'Copy failed';
-          setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
-        });
+          btn.textContent = 'Copied ✓'; btn.classList.add('copied');
+          setTimeout(() => { btn.textContent = original; btn.classList.remove('copied'); }, 1500);
+        };
+        const fail = () => { btn.textContent = 'Copy failed'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(succeed).catch(() => { doFallback() ? succeed() : fail(); });
+        } else {
+          doFallback() ? succeed() : fail();
+        }
       });
     });
 
